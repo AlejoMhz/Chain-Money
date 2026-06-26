@@ -1,0 +1,65 @@
+
+body {
+    background-color: #091744 !important;
+    color: white !important; 
+}
+
+/* Clase general para textos dorados */
+.text-gold {
+    color: gold !important;
+}
+
+
+.navbar {
+    border-radius: 80px;
+    border: 5px solid gold;
+    margin-top: 15px;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: white !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover,
+.navbar-nav .nav-link:hover {
+    color: gold !important;
+}
+
+
+.carrusel-institucional {
+    border: 5px solid gold;
+    border-radius: 15px;
+    overflow: hidden; 
+}
+
+
+.fondo-caption {
+    background-color: rgba(9, 23, 68, 0.7);
+    padding: 15px;
+}
+
+
+.alerta-institucional {
+    background-color: rgba(255, 215, 0, 0.1); /* Fondo dorado muy suave */
+    border-left: 5px solid gold;
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+    color: white;
+}
+
+
+.card-institucional {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 2px solid gold;
+    border-radius: 10px;
+}
+.col-12 {
+    margin-top: 30px;
+}
+.card-institucional .card-footer {
+    background-color: transparent;
+    border-top: 1px solid rgba(255, 215, 0, 0.3);
+}

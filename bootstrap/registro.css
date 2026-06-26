@@ -1,0 +1,49 @@
+
+body {
+    background-color: #091744 !important;
+    color: white !important; 
+}
+
+
+.text-gold {
+    color: gold !important;
+}
+
+
+.navbar {
+    border-radius: 80px;
+    border: 5px solid gold;
+    margin-top: 15px;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: white !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover,
+.navbar-nav .nav-link:hover {
+    color: gold !important;
+}
+
+
+.card-institucional {
+    background-color: rgba(255, 255, 255, 0.05); 
+    border: 2px solid gold; 
+    border-radius: 15px;
+    color: white; 
+}
+
+
+.btn-gold {
+    background-color: gold;
+    color: #091744;
+    border: 2px solid gold;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: transparent;
+    color: gold;
+}
